@@ -28,5 +28,5 @@ When you run the program, you will see a menu with the following options:
 ### Using Terminal / Command Prompt
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/TreasureHunt.git
+   git clone https://github.com/lejjudas/TreasureHunt.git
    cd TreasureHunt
